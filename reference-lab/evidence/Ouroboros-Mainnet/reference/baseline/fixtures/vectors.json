@@ -1,0 +1,16 @@
+{
+  "beacon": {
+    "sha256": "b8d857292f8f376d4cc5c2f92ce05f6479bce75e755ac142ee42289412fdad99",
+    "aggregate": "a4010c95e08aec9daf362f67ca92f9096e9b9a6fb21726d48975172e26a6c325",
+    "program": "0061736d01000000010b026000017f60027f7f017f0303020001070e020361736b0000047265616400010a0e02040041010b070020002001730b",
+    "dependency": "2a000000",
+    "manifest": "{\"profile\":\"ouroboros-1\",\"runtime\":\"dial-1\",\"cap\":\"getNetwork\",\"build\":{\"metanetBuild\":\"1.0\",\"files\":[[\"/app.wasm\",\"dbd9af818c9b0fbc9d36ed1282b30dee3505f4d637b5e7b49dc3a032c0f6a0e3\"],[\"/dial.bin\",\"e8a4b2ee7ede79a3afb332b5b6cc3d952a65fd8cffb897f5d18016577c33d7cc\"]]},\"aggregate\":\"a4010c95e08aec9daf362f67ca92f9096e9b9a6fb21726d48975172e26a6c325\"}"
+  },
+  "cadence": {
+    "sha256": "289a7ae3db16c305c299283e42b7522184b53357835e162e9c77b1b4dd4cd64e",
+    "aggregate": "1ec9bf9c59682b218113f3a3bf6e88412edb6864bc347a6d41e1df0f6240a499",
+    "program": "0061736d01000000010b026000017f60027f7f017f0303020001070e020361736b0000047265616400010a0e02040041020b070020002001700b",
+    "dependency": "0c000000",
+    "manifest": "{\"profile\":\"ouroboros-1\",\"runtime\":\"dial-1\",\"cap\":\"getHeight\",\"build\":{\"metanetBuild\":\"1.0\",\"files\":[[\"/app.wasm\",\"df647deef9bea8d549353d5c40ec2392c72aee337126de58327586dea44f7039\"],[\"/dial.bin\",\"42f4aeb81c1ef81f771f3de8abca9dcf66901c575530e7672e4b1146474ae650\"]]},\"aggregate\":\"1ec9bf9c59682b218113f3a3bf6e88412edb6864bc347a6d41e1df0f6240a499\"}"
+  }
+}

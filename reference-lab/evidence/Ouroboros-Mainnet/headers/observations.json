@@ -1,0 +1,20 @@
+{
+  "observedAt": 1798711403,
+  "sources": [
+    "https://api.whatsonchain.com/v1/bsv/main/chain/info",
+    "https://api.bitails.io/block/latest",
+    "https://mainnet-chaintracks.babbage.systems/findChainTipHashHex"
+  ],
+  "woc": {
+    "chain": "main",
+    "blocks": 982220,
+    "bestblockhash": "000000000000000019cfe5c2bcb70d7463673206613b5e3059c491b577d07a7f",
+    "chainwork": "00000000000000000000000000000000000000000170493f1cc8dfb4f16c143f"
+  },
+  "bitails": {
+    "height": 982220,
+    "hash": "000000000000000019cfe5c2bcb70d7463673206613b5e3059c491b577d07a7f"
+  },
+  "babbage": "000000000000000019cfe5c2bcb70d7463673206613b5e3059c491b577d07a7f",
+  "headersSha256": "6bb85b09195bf960dd5d8ae77e6a4681cb27e9679bde2f49c2c7c6685ad7dade"
+}

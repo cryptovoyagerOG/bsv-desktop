@@ -6,6 +6,7 @@ import { AppCatalog as AppCatalogAPI } from 'metanet-apps'
 import type { PublishedApp } from 'metanet-apps/src/types'
 import { WalletContext } from '../../WalletContext'
 import { openUrl } from '../../utils/openUrl'
+import { OuroborosReferencePanel } from '../../ouroboros/ReferencePanel'
 import { applyAppIconFallback, FALLBACK_APP_ICON } from '../../utils/appIconFallback'
 
 export default function AppsHub() {
@@ -28,6 +29,7 @@ export default function AppsHub() {
     catch { setError('This app does not have a valid website address.') }
   }
   return <>
+    <OuroborosReferencePanel />
     <Typography variant="h1">Your wallet opens doors.</Typography><Typography color="text.secondary" sx={{ mt: 1, mb: 3 }}>Discover apps that put your payments and identity to work.</Typography>
     <Stack direction={{ xs: 'column', sm: 'row' }} justifyContent="space-between" gap={2} sx={{ mb: 3 }}><Tabs value={tab} onChange={(_, next) => setTab(next)} aria-label="Apps"><Tab label="Discover" /><Tab label={`Connected${recentApps.length ? ` · ${recentApps.length}` : ''}`} /></Tabs><TextField size="small" label="Search apps" value={search} onChange={event => setSearch(event.target.value)} InputProps={{ startAdornment: <InputAdornment position="start"><SearchRounded sx={{ fontSize: 20 }} /></InputAdornment> }} sx={{ width: { xs: '100%', sm: 270 } }} /></Stack>
     {error && <Alert severity="info" sx={{ mb: 3 }} action={<Button onClick={() => void load()} disabled={loading}>Retry</Button>}>{error}</Alert>}
